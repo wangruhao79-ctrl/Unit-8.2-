@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 8.2 Education - University Explorer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef5fb;
+    color:#2d3436;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#00b894,#0984e3);
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+section{
+    width:92%;
+    max-width:1300px;
+    margin:30px auto;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#0984e3;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.subtitle{
+    margin-bottom:20px;
+    color:#636e72;
+}
+
+.word-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+    gap:12px;
+}
+
+.word{
+    background:#00cec9;
+    color:white;
+    padding:14px;
+    text-align:center;
+    border-radius:14px;
+    font-weight:bold;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.word:hover{
+    transform:scale(1.05);
+    background:#00b894;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#f8fbff;
+    border-radius:18px;
+    overflow:hidden;
+    border:3px solid #dfe6e9;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#6c5ce7;
+    margin-bottom:12px;
+    font-size:24px;
+}
+
+.traits{
+    margin-left: 20px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    color: #2d3436;
+}
+
+.traits li {
+    margin-bottom: 5px;
+}
+
+.fill-blank {
+    border: none;
+    border-bottom: 2px solid #0984e3;
+    background: transparent;
+    font-size: 16px;
+    width: 160px;
+    color: #00b894;
+    font-weight: bold;
+    outline: none;
+    text-align: center;
+    padding: 2px 5px;
+    transition: 0.3s;
+}
+
+.fill-blank:focus {
+    border-bottom: 2px solid #00b894;
+    width: 180px;
+}
+
+.prompt-box{
+    background:#ecf7ff;
+    padding:20px;
+    border-radius:12px;
+    margin-top:15px;
+}
+
+.prompt-box ol{
+    margin-left:20px;
+    margin-top: 10px;
+}
+
+.prompt-box li {
+    margin-bottom: 10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#0984e3;
+    color:white;
+    padding:14px;
+}
+
+td{
+    border:1px solid #dfe6e9;
+    padding:12px;
+    vertical-align:top;
+}
+
+tr:nth-child(even){
+    background:#f9fbff;
+}
+
+textarea{
+    width:100%;
+    height:170px;
+    border-radius:12px;
+    padding:15px;
+    border:2px solid #dfe6e9;
+    font-size:16px;
+    resize:vertical;
+}
+
+.speaking{
+    background:#fff4e6;
+    border-left:8px solid #fdcb6e;
+    padding:20px;
+    border-radius:15px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    color:#636e72;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:34px;
+    }
+    h2{
+        font-size:26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Unit 8.2 Education</h1>
+    <p>University Explorer - Interactive Lesson</p>
+</header>
+
+<section>
+    <h2>📚 Vocabulary Bank</h2>
+    <p class="subtitle">Read the words aloud and use them to describe universities.</p>
+
+    <div class="word-grid">
+        <div class="word">low</div>
+        <div class="word">old</div>
+        <div class="word">busy</div>
+        <div class="word">smart</div>
+        <div class="word">curious</div>
+        <div class="word">clean</div>
+        <div class="word">kind</div>
+        <div class="word">helpful</div>
+        <div class="word">patient</div>
+        <div class="word">convenient</div>
+        <div class="word">friendly</div>
+        <div class="word">practical</div>
+        <div class="word">high</div>
+        <div class="word">useful</div>
+        <div class="word">easy</div>
+        <div class="word">varied</div>
+        <div class="word">knowledgeable</div>
+        <div class="word">affordable</div>
+        <div class="word">enthusiastic</div>
+        <div class="word">hardworking</div>
+        <div class="word">modern</div>
+        <div class="word">difficult</div>
+        <div class="word">strict</div>
+        <div class="word">demanding</div>
+    </div>
+</section>
+
+<section>
+    <h2>🏫 Explore Vietnamese Universities</h2>
+
+    <div class="cards">
+        <!-- LAW -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop" alt="Students walking on a university campus">
+            <div class="card-content">
+                <h3>1. Ho Chi Minh City University of Law</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <ul class="traits">
+                    <li>strict but knowledgeable teachers</li>
+                    <li>demanding curriculum</li>
+                    <li>hardworking students</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The teachers may be <input type="text" class="fill-blank">.</li>
+                        <li>The curriculum looks <input type="text" class="fill-blank">.</li>
+                        <li>The students probably study <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- UEH -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop" alt="Modern university building exterior">
+            <div class="card-content">
+                <h3>2. University of Economics Ho Chi Minh City</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <ul class="traits">
+                    <li>modern campus</li>
+                    <li>professional environment</li>
+                    <li>practical courses</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The university looks <input type="text" class="fill-blank">.</li>
+                        <li>The students seem <input type="text" class="fill-blank">.</li>
+                        <li>The courses may be <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- UFM -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="Students working together on laptops">
+            <div class="card-content">
+                <h3>3. University of Finance and Marketing</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <ul class="traits">
+                    <li>modern facilities</li>
+                    <li>technology in learning</li>
+                    <li>affordable vs expensive tuition</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The facilities are <input type="text" class="fill-blank">.</li>
+                        <li>Students here are <input type="text" class="fill-blank">.</li>
+                        <li>The tuition fees may be <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- MEDICINE -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?q=80&w=1200&auto=format&fit=crop" alt="Student looking through a microscope in a lab">
+            <div class="card-content">
+                <h3>4. University of Medicine and Pharmacy at Ho Chi Minh City</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <ul class="traits">
+                    <li>busy students</li>
+                    <li>difficult courses</li>
+                    <li>practical training</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The students look <input type="text" class="fill-blank">.</li>
+                        <li>The curriculum may be <input type="text" class="fill-blank">.</li>
+                        <li>The teachers must be <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- USSH -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop" alt="Students sitting together outside smiling">
+            <div class="card-content">
+                <h3>5. University of Social Sciences and Humanities - VNUHCM</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <ul class="traits">
+                    <li>psychology</li>
+                    <li>education</li>
+                    <li>social sciences majors</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The university looks <input type="text" class="fill-blank">.</li>
+                        <li>Students may study <input type="text" class="fill-blank">.</li>
+                        <li>The curriculum seems <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTU -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1200&auto=format&fit=crop" alt="Large spacious university campus courtyard">
+            <div class="card-content">
+                <h3>6. Can Tho University</h3>
+                <p>This university is famous for <input type="text" class="fill-blank" placeholder="..."> major(s).</p>
+                
+                <div class="prompt-box" style="margin-top: 25px;">
+                    <p><b>Complete the sentences:</b></p>
+                    <ol>
+                        <li>The campus looks <input type="text" class="fill-blank">.</li>
+                        <li>The facilities seem <input type="text" class="fill-blank">.</li>
+                        <li>Students may <input type="text" class="fill-blank">.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>✍️ Adjective Recycling Table</h2>
+    <p class="subtitle">Complete the table with adjectives from the lesson.</p>
+
+    <table>
+        <tr>
+            <th>Category</th>
+            <th>Examples</th>
+        </tr>
+        <tr>
+            <td>Teachers</td>
+            <td contenteditable="true"></td>
+        </tr>
+        <tr>
+            <td>Students</td>
+            <td contenteditable="true"></td>
+        </tr>
+        <tr>
+            <td>Facilities</td>
+            <td contenteditable="true"></td>
+        </tr>
+        <tr>
+            <td>Tuition fees</td>
+            <td contenteditable="true"></td>
+        </tr>
+        <tr>
+            <td>Curriculum</td>
+            <td contenteditable="true"></td>
+        </tr>
+        <tr>
+            <td>Majors</td>
+            <td contenteditable="true"></td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>🗣️ Pair Speaking Activity</h2>
+
+    <div class="speaking">
+        <p><b>Student A:</b> Choose one university.</p>
+        <p><b>Student B:</b> Ask questions.</p>
+        <br>
+        <ul style="margin-left: 20px;">
+            <li>What majors can students study there?</li>
+            <li>What are the teachers like?</li>
+            <li>What are the students like?</li>
+            <li>Are the facilities modern or old?</li>
+            <li>Is the curriculum easy or difficult?</li>
+            <li>Are the tuition fees high or affordable?</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>✏️ Writing Practice</h2>
+    <p class="subtitle">Write 5-6 sentences about your dream university.</p>
+    <textarea placeholder="Example: My dream university is modern and friendly..."></textarea>
+</section>
+
+<div class="footer">
+    🌟 English is fun! Keep practicing! 🌟
+</div>
+
+</body>
+</html>
